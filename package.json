@@ -1,0 +1,43 @@
+{
+  "name": "ecommerce-test-framework",
+  "version": "1.0.0",
+  "description": "Comprehensive Playwright-based test automation framework for eCommerce testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:safari": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project=mobile",
+    "test:api": "playwright test tests/api/",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "report": "playwright show-report",
+    "report:open": "npx playwright show-report playwright-report",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [
+    "playwright",
+    "test-automation",
+    "ecommerce",
+    "qa",
+    "testing",
+    "framework"
+  ],
+  "author": "Caleb Solomon",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "allure-playwright": "^2.10.0",
+    "dotenv": "^16.3.1",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "faker": "^5.5.3"
+  }
+}
